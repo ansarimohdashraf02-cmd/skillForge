@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@import "tailwindcss";
+
+:root {
+  --bg-page: #FAF7F2;
+  --bg-card: #FFFFFF;
+  --bg-hover: #F2ECE1;
+  --border-subtle: #E6DFD5;
+  --text-main: #29221E;
+  --text-muted: #6E655F;
+  --accent: #3B6E52;
+  --highlight: #C2412D;
+  --color-terracotta: #C86D51;     
+  --color-terracotta-hover: #B55D42; 
+  --color-terracotta-soft: #F3E2DC;
+}
+
+.dark {
+  --bg-page: #12100E;
+  --bg-card: #1C1916;
+  --bg-hover: #26221E;
+  --border-subtle: #2E2924;
+  --text-main: #F5F2EB;
+  --text-muted: #A39B93;
+  --accent: #529471;
+  --highlight: #E05A47;
+  --color-terracotta: #D98266;       
+  --color-terracotta-hover: #E3957C;
+  --color-terracotta-soft: #3D251E;
+}
+
+@theme inline {
+  --color-page: var(--bg-page);
+  --color-card: var(--bg-card);
+  --color-hover: var(--bg-hover);
+  --color-subtle: var(--border-subtle);
+  --color-main: var(--text-main);
+  --color-muted: var(--text-muted);
+  --color-accent: var(--accent);
+  --color-highlight: var(--highlight);
+  --color-terracotta: var(--color-terracotta);
+  --color-terracotta-hover: var(--color-terracotta-hover);
+  --color-terracotta-soft: var(--color-terracotta-soft);
+
+  --font-serif: "Newsreader", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+}
+
+/* Custom thin scrollbar for Chrome, Edge, Safari */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(140, 130, 120, 0.35);
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #C86D51; /* warm terracotta */
+}
+
+/* Dark mode */
+.dark .custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(250, 247, 242, 0.2);
+}
+
+.dark .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #D98266; /* lighter terracotta for dark mode */
+}
+
+/* Firefox support */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(140, 130, 120, 0.35) transparent;
+}
+
+.dark .custom-scrollbar {
+  scrollbar-color: rgba(250, 247, 242, 0.2) transparent;
+}
